@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using the kanji you learned.',
+      
+      quizlet : 
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Fill in the blanks with the appropriate mixes of kanji and hiragana.</p>'+
+      '<div class="count-problems valign-top">'+
+        '<div class="problem">{来年|らいねん}、この{町|まち}に{住む|すむ}つもりです。</div>'+
+        '<div class="problem">{今年|ことし}の{お正月|おしょうがつ}に{雪|ゆき}が<ruby>降<rt>ふ</rt></ruby>りました。</div>'+
+        '<div class="problem">{自分|じぶん}の<ruby>時計<rt>とけい</rt></ruby>を{売って|うって}、友だちのプレゼントを{買いました|かいました}。</div>'+
+        '<div class="problem">{道|みち}におじぞうさんが{立って|たって}います。</div>'+
+        '<div class="problem">あしたの{朝|あさ}、かさを{持って|もって}きてください。</div>'+
+        '<div class="problem">{夜|よる}が{長く|ながく}なりました。</div>'+
+      '</div><br>'+
+
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Using the kanji you know, translate the sentences into Japanese.</p>'+
+      '<div class="count-problems">'+
+        '<div class="problem">'+
+          'I will become a third-year student this year.<br>'+
+          '{%(私は/)今年、三年生になります|%(わたしは/)ことし、さんねんせいになります|' + Japanese.getAlts('{私}は{今年}、{三年生}になります', 'わたし|ことし|さんねんせい') + Japanese.getAlts('{今年}、{三年生}になります', 'ことし|さんねんせい') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'It snowed this morning.<br>'+
+          '{今朝、雪が降りました|けさ、ゆきがふりました|' + Japanese.getAlts('{今朝}、{雪}が{降}りました', 'けさ|ゆき|ふ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I sold my old car and bought a new one.<br>'+
+          '{%(私は/)古い車を売って、新しいのを買いました|%(わたし/)はふるいくるまをうって、あたらしいのをかいました|' + Japanese.getAlts('{私}は{古}い{車}を{売}って、{新}しいのを{買}いました', 'わたし|ふる|くるま|う|あたら|か') + Japanese.getAlts('{古}い{車}を{売}って、{新}しいのを{買}いました', 'ふる|くるま|う|あたら|か') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Ms. Yamada is tall and has long hair.<br>'+
+          '{山田さんは背が高くて、髪が長いです|やまださんはせがたかくて、かみがながいです|' + Japanese.getAlts('{山田}さんは{背}が{高}くて、{髪}が{長}いです', 'やまだ|せ|たか|かみ|なが') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Shall I carry your bag?<br>'+
+          '{荷物を持ちましょうか|にもつをもちましょうか|' + Japanese.getAlts('{荷物}を{持}ちましょうか', 'にもつ|も') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'A new year will begin tomorrow.<br>'+
+          '{明日新しい年が始まります|あしたあたらしいとしがはじまります|' + Japanese.getAlts('{明日}{新}しい{年}が{始}まります', 'あした|あたら|とし|はじ') + 'answer}。'+
+        '</div>'+
+      '</div>'
+    });</script>
+  </body>
+</html>

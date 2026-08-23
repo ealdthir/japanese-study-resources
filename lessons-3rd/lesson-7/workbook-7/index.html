@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems by using the {!GRI|counter for people|l7-p6}, 人.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Answer the following questions in Japanese by translating the sentences.</p>'+
+        
+        '<div class="problem">'+
+          '<ruby>兄弟<rt>きょうだい</rt></ruby>がいますか。<ruby>何人<rt>なんにん</rt></ruby>いますか。<br>'+
+          '(Yes, I have siblings. I have 2.)<br>'+
+          '{はい、%(兄弟が/)います。二人います。|はい、%(きょうだいが/)います。ふたりいます。|' + Japanese.getAlts('はい、{兄弟}がいます。{二人}います。', 'きょうだい|ふたり') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>ルームメイト<rt>roommate</rt></ruby>がいますか。<ruby>何人<rt>なんにん</rt></ruby>いますか。<br>'+
+          '(Yes, I have a roommate. I have 1.)<br>'+
+          '{はい、%(ルームメイトが/)います。一人います。|はい、%(ルームメイトが/)います。ひとりいます。|' + Japanese.getAlts('はい、ルームメ{イ}トがいます。{一人}います。', 'ー|ひとり') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>日本語<rt>にほんご</rt></ruby>のクラスに<ruby>学生<rt>がくせい</rt></ruby>が<ruby>何人<rt>なんにん</rt></ruby>いますか。<br>'+
+          '(There are 6 students in my Japanese class.)<br>'+
+          '{%(日本語のクラスに学生が/)六人います|%(にほんごのクラスにがくせいが/)ろくにんいます|' + Japanese.getAlts('{日本語}のクラスに{学生}が{六人}います', 'にほんご|がくせい|ろくにん') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'あなたの<ruby>町<rt>まち</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>が<ruby>何人<rt>なんにん</rt></ruby>ぐらい<ruby>住<rt>す</rt></ruby>んでいますか。<br>'+
+          '(There are about 8,000 people living in my town.)<br>'+
+          '{%(私の町に人が/)八千人ぐらい住んでいます|%(わたしのまちにひとが/)はっせんにんぐらいすんでいます|' + Japanese.getAlts('{私}の{町}に{人}が{八千人}ぐらい{住}んでいます', 'わたし|まち|ひと|はっせんにん|す') + Japanese.getAlts('{八千人}ぐらい{住}んでいます', 'はっせんにん|す') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>日本人<rt>にほんじん</rt></ruby>の<ruby>友<rt>とも</rt></ruby>だちが<ruby>何人<rt>なんにん</rt></ruby>いますか。<br>'+
+          '(I have 2 Japanese friends.)<br>'+
+          '{%(日本人の友だちが/)二人います|%(にほんじんのともだちが/)ふたりいます|' + Japanese.getAlts('{日本人}の{友}{達}が{二人}います', 'にほんじん|とも|だち|ふたり') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Translate the following sentences.</p>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Q：How many students are there in your school?<br>'+
+            '{あなたの学校に学生が何人いますか|あなたのがっこうにがくせいがなんにんいますか|' + Japanese.getAlts('あなたの{学校}に{学生}が{何人}いますか', 'がっこう|がくせい|なんにん') + 'answer}。<br><br><br>'+
+            'A：There are about 10,000 students in my school.<br>'+
+            '{私の学校に学生が一万人ぐらいいます|わたしのがっこうにがくせいがいちまんにんぐらいいます|' + Japanese.getAlts('{私}の{学校}に{学生}が{一万人}ぐらいいます', 'わたし|がっこう|がくせい|いちまんにん') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'My older sister has two children.<br>'+
+          '{姉は子どもが二人います|あねはこどもがふたりいます|' + Japanese.getAlts('{姉}は{子}{供}が{二人}います', 'あね|こ|ども|ふたり') + 'answer}。'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

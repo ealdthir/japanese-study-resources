@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Solve the problems using the framework "{!GRI|XはYです|l1-p1}."',
+
+      quizlet : 
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Look at Takeshi\'s profile and describe him in Japanese.</p>'+
+      '<div class="columns-2 clear">'+
+        '<div class="count-problems">'+
+          '<div class="problem">たけしさんは{にじゅうにさいです|二十二歳です|answer;width:200;hint:(age)}。</div>'+
+          '<div class="problem">たけしさんは{にほんじんです|日本人です|answer;width:200;hint:(nationality)}。</div>'+
+          '<div class="problem">たけしさんは{よねんせいです|四年生です|answer;width:200;hint:(year in school)}。</div>'+
+        '</div>'+
+
+        '<div class="center">'+
+          '{!IMG|3rd-takeshi.png|たけし}<br>'+
+          'Takeshi, 22 years old<br>'+
+          'Japanese<br>'+
+          '4th-year student'+
+        '</div>'+
+      '</div>'+
+        
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Using the framework "XはYです," translate the following sentences into Japanese.</p>'+
+      '<div class="count-problems">'+
+        '<div class="problem">'+
+          'Ms. Ogawa is Japanese.<br>'+
+          '{おがわさん}は{にほんじん|日本人|answer}です。'+
+        '</div>'+
+
+        '<div class="problem">'+
+          'Mr. Takeda is a teacher.<br>'+
+          '{たけださんはせんせいです|たけださんは先生です|answer}。'+
+        '</div>'+
+
+        '<div class="problem">'+
+          'I am an international student.<br>'+
+          '{わたしはりゅうがくせいです|私は留学生です|' + Japanese.getAlts('{私}は{留学生}です', 'わたし|りゅうがくせい') + 'answer}。'+
+        '</div>'+
+
+        '<div class="problem">'+
+          'Haruna is a first-year student.<br>'+
+          '{はるなさんはいちねんせいです|はるなさんは一年生です|answer}。'+
+        '</div>'+
+
+        '<div class="problem">'+
+          'Ms. Yamamoto is 25 years old.<br>'+
+          '{やまもとさんはにじゅうごさいです|やまもとさんは二十五歳です|answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

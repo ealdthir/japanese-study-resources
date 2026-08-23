@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|あります／います|l4-p1}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences into Japanese.</p>'+
+        '<div class="problem">'+
+          'There is a bus stop over there.<br>'+
+          '{あそこにバス停があります|あそこにバスていがあります|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'There will be no class on Thursday.<br>'+
+          '{木曜日にクラスがありません|もくようびにクラスがありません|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I do not have a bicycle. (lit., There is not a bicycle.)<br>'+
+          '{%(私は/)自転車がありません|%(わたしは/)じてんしゃがありません|' + Japanese.getAlts('{私}は{自転車}がありません', 'わたし|じてんしゃ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'There is Professor Yamashita over there.<br>'+
+          '{あそこに山下先生がいます|あそこにやましたせんせいがいます|' + Japanese.getAlts('あそこに{山下}{先生}がいます', 'やました|せんせい') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I have a child. (lit., There is a child.)<br>'+
+          '{%(私は/)子供がいます|%(わたしは/)こどもがいます|' + Japanese.getAlts('{私}は{子}{供}がいます', 'わたし|こ|ども') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Answer the following questions in Japanese using the given cues.</p>'+
+        '<div class="problem">'+
+          'あした、アルバイトがありますか。<br>'+
+          '(No, there is not.)<br>'+
+          '{いいえ、%(明日、アルバイトが/)ありません|いいえ、%(あした、アルバイトが/)ありません|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'いつ<ruby>日本語<rt>にほんご</rt></ruby>のクラスがありますか。<br>'+
+          '(There is Japanese class on Monday, Wednesday, and Friday.)<br>'+
+          '{月曜日と水曜日と金曜日に%(日本語のクラスが/)あります|げつようびとすいようびときんようびに%(にほんごのクラスが/)あります|' + Japanese.getAlts('{月曜日}と{水曜日}と{金曜日}に{日本語}のクラスがあります', 'げつようび|すいようび|きんようび|にほんご') + Japanese.getAlts('{月曜日}と{水曜日}と{金曜日}にあります', 'げつようび|すいようび|きんようび') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>日本<rt>にほん</rt></ruby>に<ruby>友<rt>とも</rt></ruby>だちがいますか。<br>'+
+          '(Yes, I have a lot of friends in Japan.)<br>'+
+          '{はい、%(日本に友だちが/)たくさんいます|はい、%(にほんにともだちが/)たくさんいます|' + Japanese.getAlts('はい、{日本}に{友}{達}がたくさんいます', 'にほん|とも|だち') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>兄弟<rt>きょうだい</rt></ruby>がいますか。<br>'+
+          '(Yes, I have an older sister and a little brother.)<br>'+
+          '{はい、お姉さんと弟がいます|はい、おねえさんとおとうとがいます|' + Japanese.getAlts('はい、お{姉}さんと{弟}がいます', 'ねえ|おとうと') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="sub-section clear" style="float:right;">'+
+          '<span class="label right"><ruby>兄弟<rt>きょうだい</rt></ruby></span>：siblings; brothers and sisters<br>'+
+          '<span class="label right">おねえさん</span>：older sister<br>'+
+          '<span class="label right">いもうと</span>：younger sister<br>'+
+          '<span class="label right">おにいさん</span>：older brother<br>'+
+          '<span class="label right">おとうと</span>：younger brother'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

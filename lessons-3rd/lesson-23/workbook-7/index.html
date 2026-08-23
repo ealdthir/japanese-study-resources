@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～まで|l23-p5}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences.</p>'+
+        '<div class="problem">'+
+          'I will not travel till I save money.<br>'+
+          '{お金をためるまで、旅行しません|おかねをためるまで、りょこうしません|' + Japanese.getAlts('お{金}をためるまで、{旅行}しません', 'かね|りょこう') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Could you wait (for me) till my homework is finished?<br>'+
+          '{宿題が終わるまで、待ってくれませんか|しゅくだいがおわるまで、まってくれませんか|' + Japanese.getAlts('{宿題}が{終}わるまで、{待}ってくれませんか', 'しゅくだい|お|ま') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You must not drink alcohol until you become 20 years old.<br>'+
+          '{二十歳になるまで、お酒を飲んではいけません|はたちになるまで、おさけをのんではいけません|' + Japanese.getAlts('{二十歳}になるまで、お{酒}を{飲}んではいけません', 'はたち|さけ|よ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You may stay at my house till you find an apartment.<br>'+
+          '{アパートを見つけるまで、私の家にいてもいいですよ|アパートをみつけるまで、わたしのいえにいてもいいですよ|' + Japanese.getAlts('アパートを{見}つけるまで、{私}の{家}にいても{い}いですよ', 'み|わたし|いえ|良') + Japanese.getAlts('アパートを{見}つけるまで、{私}の{家}にいても{よ}いですよ', 'み|わたし|いえ|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You must take care of your pets till they die.<br>'+ // ngl that one was pretty dark, but yeah.. memento mori
+          '{ペットが死ぬまで、世話をしなければいけません|ペットがしぬまで、せわをしなければいけません|' + Japanese.getAlts('ペットが{死}ぬまで、{世話}をしなければいけません', 'し|せわ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I had to wait till the rain stopped.<br>'+
+          '{雨がやむまで、待たなければいけませんでした|あめがやむまで、またなければいけませんでした|' + Japanese.getAlts('{雨}がやむまで、{待}たなければいけませんでした', 'あめ|ま') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Answer the questions by translating the sentences, using a verb + {!GRI|まで|l23-p5}.</p>'+
+        '<div class="problem">'+
+          'いつまで<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けるつもりですか。<br>'+
+          '(I plan to continue studying Japanese until I graduate.)<br>'+
+          '{卒業するまで、日本語の勉強を続けるつもりです|そつぎょうするまで、にほんごのべんきょうをつづけるつもりです|' + Japanese.getAlts('{卒業}するまで、{日本語}の{勉強}を{続}けるつもりです', 'そつぎょう|にほんご|べんきょう|つづ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'いつまで<ruby>親<rt>おや</rt></ruby>と<ruby>住<rt>す</rt></ruby>むつもりですか。<br>'+
+          '(I plan to live with my parents until I get married.)<br>'+
+          '{結婚するまで、親と住むつもりです|けっこんするまで、おやとすむつもりです|' + Japanese.getAlts('{結婚}するまで、{親}と{住}むつもりです', 'けっこん|おや|す') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'いつまで<ruby>今<rt>いま</rt></ruby><ruby>住<rt>す</rt></ruby>んでいる<ruby>町<rt>まち</rt></ruby>にいるつもりですか。<br>'+
+          '(I plan to stay in my current town until I find a new job.)<br>'+
+          '{新しい仕事を見つけるまで、今の町にいるつもりです|あたらしいしごとをみつけるまで、いまのまちにいるつもりです|' + Japanese.getAlts('{新}しい{仕事}を{見}つけるまで、{今}の{町}にいるつもりです', 'あたら|しごと|み|いま|まち') + 'answer}。'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

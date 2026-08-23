@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Answer the following questions in Japanese by translating the sentences.',
+
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Answer the following questions in Japanese.</p>'+
+        
+        '<div class="problem">'+
+          'よくスポーツをしますか。<br>'+
+          '(No, I don\'t play sports much.)<br>'+
+          '{いいえ、あまりスポーツをしません}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'よく<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ますか。<br>'+
+          '(Yes, I often watch movies.)<br>'+
+          '{はい、よく映画を見ます|はい、よくえいがをみます|' + Japanese.getAlts('はい、{よ}く{映画}を{見}ます', '良|えいが|み') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'よく<ruby>何<rt>なに</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みますか。<br>'+
+          '(I often drink water.)<br>'+
+          '{よく水を飲みます|よくみずをのみます|' + Japanese.getAlts('{よ}く{水}を{飲}みます', '良|みず|の') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>音楽<rt>おんがく</rt></ruby>はよく<ruby>何<rt>なに</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きますか。<br>'+
+          '(I often listen to rock.)<br>'+
+          '{よくロックを聞きます|よくロックをききます|' + Japanese.getAlts('{よ}くロックを{聞}きます', '良|き') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'どこで<ruby>勉強<rt>べんきょう</rt></ruby>しますか。<br>'+
+          '(I study at the library.)<br>'+
+          '{図書館で勉強します|としょかんでべんきょうします|' + Japanese.getAlts('{図書館}で{勉強}します', 'としょかん|べんきょう') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>週末<rt>しゅうまつ</rt></ruby>はよくどこに<ruby>行<rt>い</rt></ruby>きますか。<br>'+
+          '(I often go to a friend\'s house.)<br>'+
+          '{よく友だちの家に行きます|よくともだちのうちにいきます|' + Japanese.getAlts('{よ}く{友}{達}の{家}に{行}きます', '良|とも|だち|うち|い') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>週末<rt>しゅうまつ</rt></ruby>はよく<ruby>何<rt>なに</rt></ruby>をしますか。<br>'+
+          '(I often eat dinner at a friend\'s house.)<br>'+
+          '{よく友だちの家で晩ご飯を食べます|よくともだちのうちでばんごはんをたべます|' + Japanese.getAlts('{よ}く{友}{達}の{家}で{晩}ご{飯}を{食}べます', '良|とも|だち|うち|ばん|はん|た') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>何時<rt>なんじ</rt></ruby>ごろ<ruby>起<rt>お</rt></ruby>きますか。<br>'+
+          '(I get up at about seven o\'clock.)<br>'+
+          '{七時ごろ起きます|しちじごろおきます|' + Japanese.getAlts('{七時}ごろ{起}きます', 'しちじ|お') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>何時<rt>なんじ</rt></ruby>ごろ<ruby>寝<rt>ね</rt></ruby>ますか。<br>'+
+          '(I go to bed at about twelve o\'clock.)<br>'+
+          '{十二時ごろ寝ます|じゅうにじごろねます|' + Japanese.getAlts('{十二時}ごろ{寝}ます', 'じゅうにじ|ね') + 'answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

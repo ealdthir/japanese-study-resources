@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～てある|l21-p2}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Describe the picture, using {!GRI|～てあります|l21-p2}.</p>'+
+        '<div class="center">{!IMG|3rd-l21-wb4.png|Room}</div><br>'+
+        '<div class="problem">{カーテンが開けてあります|カーテンがあけてあります|answer}。</div>'+
+        '<div class="problem">{窓が閉めてあります|まどがしめてありま|' + Japanese.getAlts('{窓}が{閉}めてあります', 'まど|し') + 'answer}。</div>'+
+        '<div class="problem">{ポスターが貼ってあります|ポスターがはってあります|answer}。</div>'+
+        '<div class="problem">{エアコンがつけてあります}。</div>'+
+        '<div class="problem">{ケーキが焼いてあります|ケーキがやいてあります|answer}。</div>'+
+      '</div><br>'+
+
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Translate the sentences, using {!GRI|～てあります|l21-p2}.</p>'+
+        '<div class="problem">'+
+          'It is cold. Is the heater on?<br>'+
+          '{寒いですね。ヒーターがつけてありますか。|さむいですね。ヒーターがつけてありますか。|answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'The dinner has been made. I hope it is delicious.<br>'+
+          '{晩ご飯が作ってあります。おいしいといいんですが。|ばんごはんがつくってあります。おいしいといいんですが。|' + Japanese.getAlts('{晩}ご{飯}が{作}ってあります。{おい}しいと{い}いんですが。', 'ばん|はん|つく|美味|良') + Japanese.getAlts('{晩}ご{飯}が{作}ってあります。{おい}しいと{よ}いんですが。', 'ばん|はん|つく|美味|良') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Two tickets for Kabuki have been bought. Would you like to come with me?<br>'+
+          '{かぶきのチケットが二枚買ってあります。一緒に行きませんか。|かぶきのチケットがにまいかってあります。いっしょにいきませんか。|' + Japanese.getAlts('{歌舞伎}のチケットが{二枚}{買}ってあります。{一緒}に{行}きませんか。', 'かぶき|にまい|か|いっしょ|い') + 'answer}'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

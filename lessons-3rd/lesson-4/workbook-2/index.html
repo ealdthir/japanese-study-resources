@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|words that describe where things are|l4-p2}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences into Japanese.</p>'+
+        '<div class="problem">'+
+          'The smartphone is on top of the desk.<br>'+
+          '{スマホはつくえの上です|スマホはつくえのうえです|' + Japanese.getAlts('スマホは{つくえ}の{上}です', '机|うえ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'The clock is on top of the desk, too.<br>'+
+          '{時計もつくえの上です|とけいもつくえのうえです|' + Japanese.getAlts('{時計}も{つくえ}の{上}です', 'とけい|机|うえ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'The hat is between the smartphone and clock.<br>'+
+          '{帽子はスマホと時計の間です|ぼうしはスマホととけいのあいだです|' + Japanese.getAlts('{帽子}はスマホと{時計}の{間}です', 'ぼうし|とけい|あいだ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'The bag is under the desk.<br>'+
+          '{かばんはつくえの下です|かばんはつくえのしたです|' + Japanese.getAlts('{かばん}は{つくえ}の{下}です', '鞄|机|した') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'The desk is near the TV.<br>'+
+          '{つくえはテレビの近くです|つくえはテレビのちかくです|' + Japanese.getAlts('{つくえ}はテレビの{近}くです', '机|ちか') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Look at the table and answer the following questions.</p>'+
+        '<table class="table center">'+
+          '<tr style="font-weight:bold;">'+
+            '<td>magazine</td>'+
+            '<td>Mary\'s umbrella</td>'+
+            '<td>Japanese book</td>'+
+            '<td>Library</td>'+
+            '<td>Bank</td>'+
+          '</tr>'+
+        
+          '<tr>'+
+            '<td>under the newspaper</td>'+
+            '<td>on the desk</td>'+
+            '<td>inside the bag</td>'+
+            '<td>behind the Post Office</td>'+
+            '<td>(to the left of/next to) the Post Office</td>'+
+          '</tr>'+
+        '</table><br>'+
+        
+        '<div class="problem">'+
+          '<ruby>雑誌<rt>ざっし</rt></ruby>はどこですか。<br>'+
+          '{%(雑誌は/)新聞の下です|%(ざっしは/)しんぶんのしたです|' + Japanese.getAlts('{雑誌}は{新聞}の{下}です', 'ざっし|しんぶん|した') + Japanese.getAlts('{新聞}の{下}です', 'しんぶん|した') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'メアリーさんの<ruby>傘<rt>かさ</rt></ruby>はどこですか。<br>'+
+          '{%(メアリーさんの傘は/)つくえの上です|%(メアリーさんのかさは/)つくえのうえです|' + Japanese.getAlts('メアリーさんの{傘}は{つくえ}の{上}です', 'かさ|机|うえ') + Japanese.getAlts('{つくえ}の{上}です', '机|うえ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>はどこですか。<br>'+
+          '{%(日本語の本は/)かばんの中です|%(にほんごのほんは/)かばんのなかです|' + Japanese.getAlts('{日本語}の{本}は{かばん}の{中}です', 'にほんご|ほん|鞄|なか') + Japanese.getAlts('{かばん}の{中}です', '鞄|なか') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>図書館<rt>としょかん</rt></ruby>はどこですか。<br>'+
+          '{%(図書館は/)郵便局の後ろです|%(としょかんは/)ゆうびんきょくのうしろです|' + Japanese.getAlts('{図書館}は{郵便局}の{後}ろです', 'としょかん|ゆうびんきょく|うし') + Japanese.getAlts('{郵便局}の{後}ろです', 'ゆうびんきょく|うし') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>銀行<rt>ぎんこう</rt></ruby>はどこですか。<br>'+
+          '{%(銀行は/)郵便局の左です|%(ぎんこうは/)ゆうびんきょくのひだりです|' + Japanese.getAlts('{銀行}は{郵便局}の{左}です', 'ぎんこう|ゆうびんきょく|ひだり') + Japanese.getAlts('{郵便局}の{左}です', 'ゆうびんきょく|ひだり') + Japanese.getAlts('{銀行}は{郵便局}の{隣}です', 'ぎんこう|ゆうびんきょく|となり') + Japanese.getAlts('{郵便局}の{隣}です', 'ゆうびんきょく|となり') + 'answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

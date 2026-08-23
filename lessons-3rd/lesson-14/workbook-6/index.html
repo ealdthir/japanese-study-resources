@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Answer the following questions in Japanese by translating the sentences.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span><ruby>日本語<rt>にほんご</rt></ruby>で<ruby>答<rt>こた</rt></ruby>えてください。</p>'+
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            '<ruby>最近<rt>さいきん</rt></ruby>(recently)、だれに<ruby>何<rt>なに</rt></ruby>をもらいましたか。<br>'+
+            '(I received a sweat shirt from my uncle.)<br>'+
+            '{おじさんにトレーナーをもらいました|おじさんからトレーナーをもらいました|answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            '<ruby>今<rt>いま</rt></ruby>までのプレゼントの<ruby>中<rt>なか</rt></ruby>で、<ruby>一番<rt>いちばん</rt></ruby><ruby>高<rt>たか</rt></ruby>そうなプレゼントは<ruby>何<rt>なん</rt></ruby>ですか。<br>'+
+            '(A personal computer.)<br>'+
+            '{パソコンです}。<br><br><br>'+
+            'だれがくれましたか。<br>'+
+            '(My father gave it to me.)<br>'+
+            '{父がくれました|ちちがくれました|answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            '<ruby>家族<rt>かぞく</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をあげるつもりですか。<br>'+
+            '(I plan to give my father a sweater for his birthday.)<br>'+
+            '{父の誕生日にセーターをあげるつもりです|ちちのたんじょうびにセーターをあげるつもりです|' + Japanese.getAlts('{父}の{誕生日}にセーターをあげるつもりです', 'ちち|たんじょうび') + 'answer}。<br><br><br>'+
+            'どうしてですか。<br>'+
+            '(Because I like knitting.)<br>'+
+            '{私は編むのが好きですから|わたしはあむのがすきですから|' + Japanese.getAlts('{私}は{編}むのが{好}きですから', 'わたし|あ|す') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            '<ruby>今度<rt>こんど</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>に<ruby>何<rt>なに</rt></ruby>がほしいですか。<br>'+
+            '(I want a new camera.)<br>'+
+            '{新しいカメラがほしいです|あたらしいカメラがほしいです|' + Japanese.getAlts('{新}しいカメラが{ほ}しいです', 'あたら|欲') + 'answer}。<br><br><br>'+
+            'どうしてですか。<br>'+
+            '(Because the one I have now is old and big.)<br>'+
+            '{今のは古くて大きいですから|いまのはふるくておおきいですから|' + Japanese.getAlts('{今}のは{古}くて{大}きいですから', 'いま|ふる|おお') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            '<ruby>今学期<rt>こんがっき</rt></ruby>、<ruby>何回<rt>なんかい</rt></ruby><ruby>遅刻<rt>ちこく</rt></ruby>しましたか。<br>'+
+            '(I was late about 5 times.)<br>'+
+            '{五回ぐらい遅刻しました|ごかいぐらいちこくしました|' + Japanese.getAlts('{五回}ぐらい{遅刻}しました', 'ごかい|ちこく') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span><ruby>日本語<rt>にほんご</rt></ruby>で<ruby>書<rt>か</rt></ruby>いてください。<br>Translate the sentences about someone\'s life ten years from now, using {!GRI|～と<ruby>思<rt>おも</rt></ruby>います|l8-p3} and {!GRI|～かもしれません|l14-p2}.</p>'+
+        '<div class="problem">'+
+          'Ten years from now, I think I will be working in Japan.<br>'+
+          '{十年後、日本で働いていると思います|じゅうねんご、にほんではたらいているとおもいます|' + Japanese.getAlts('{十年後}、{日本}で{働}いていると{思}います', 'じゅうねんご|にほん|はたら') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I\'ll be working for a big company, and may be rich.<br>'+
+          '{大きい会社に勤めていて、お金持ちかもしれません|おおきいかいしゃにつとめていて、おかねもちかもしれません|' + Japanese.getAlts('{大}きい{会社}に{勤}めていて、お{金持}ちかもしれません', 'おお|かいしゃ|つと|かねも') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I may marry my current girlfriend.<br>'+
+          '{今の彼女と結婚しているかもしれません|いまのかのじょとけっこんしているかもしれません|' + Japanese.getAlts('{今}の{彼女}と{結婚}しているかもしれません', 'いま|かのじょ|けっこん') + 'answer}。'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

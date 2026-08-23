@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～ほうがいいです|l12-p3}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences.</p>'+
+        '<div class="problem">'+
+          'You\'d better go to a hospital.<br>'+
+          '{病院に行ったほうがいいです%(よ/)|びょういんにいったほうがいいです%(よ/)|' + Japanese.getAlts('{病院}に{行}った{ほう}が{い}いです{よ}', 'びょういん|い|方|良|') + Japanese.getAlts('{病院}に{行}った{ほう}が{よ}いです{よ}', 'びょういん|い|方|良|') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You\'d better memorize kanji.<br>'+
+          '{漢字を覚えたほうがいいです%(よ/)|かんじをおぼえたほうがいいです%(よ/)|' + Japanese.getAlts('{漢字}を{覚}えた{ほう}が{い}いです{よ}', 'かんじ|おぼ|方|良|') + Japanese.getAlts('{漢字}を{覚}えた{ほう}が{よ}いです{よ}', 'かんじ|おぼ|方|良|') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You\'d better call your mother more.<br>'+
+          '{お母さんにもっと電話したほうがいいです%(よ/)|おかあさんにもっと電話したほうがいいです%(よ/)|' + Japanese.getAlts('お{母}さんにもっと{電話}した{ほう}が{い}いです{よ}', 'かあ|でんわ|方|良|') + Japanese.getAlts('お{母}さんにもっと{電話}した{ほう}が{よ}いです{よ}', 'かあ|でんわ|方|良|') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You\'d better not worry.<br>'+
+          '{心配しないほうがいいです%(よ/)|しんぱいしないほうがいいです%(よ/)|' + Japanese.getAlts('{心配}しない{ほう}が{い}いです{よ}', 'しんぱい|方|良|') + Japanese.getAlts('{心配}しない{ほう}が{よ}いです{よ}', 'しんぱい|方|良|') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'You\'d better not eat too much.<br>'+
+          '{食べすぎないほうがいいです%(よ/)|たべすぎないほうがいいです%(よ/)|' + Japanese.getAlts('{食}べすぎない{ほう}が{い}いです{よ}', 'た|方|良|') + Japanese.getAlts('{食}べすぎない{ほう}が{よ}いです{よ}', 'た|方|良|') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Give advice using {!GRI|～ほうがいいですよ|l12-p3} by translating the sentences.</p>'+
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend：あした<ruby>試験<rt>しけん</rt></ruby>があるんです。<br>'+
+            'You：{今日、出かけないほうがいいですよ|きょう、でかけないほうがいいですよ|' + Japanese.getAlts('{今日}、{出}かけない{ほう}が{い}いですよ', 'きょう|で|方|良') + Japanese.getAlts('{今日}、{出}かけない{ほう}が{よ}いですよ', 'きょう|で|方|良') + 'answer;hint:(You\'d better not go out today.);width:250}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend：おなかがすいたんです。<br>'+
+            'You：{何か食べたほうがいいですよ|なにかたべたほうがいいですよ|' + Japanese.getAlts('{何}か{食}べた{ほう}が{い}いですよ', 'なに|た|方|良') + Japanese.getAlts('{何}か{食}べた{ほう}が{よ}いですよ', 'なに|た|方|良') + 'answer;hint:(You\'d better eat something.);width:250}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend：かぜをひいたんです。<br>'+
+            'You：{薬を飲んだほうがいいですよ|くすりをのんだほうがいいですよ|' + Japanese.getAlts('{薬}を{飲}んだ{ほう}が{い}いですよ', 'くすり|の|方|良') + Japanese.getAlts('{薬}を{飲}んだ{ほう}が{よ}いですよ', 'くすり|の|方|良') + 'answer;hint:(You\'d better take medicine.);width:250}。'+
+          '</div>'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

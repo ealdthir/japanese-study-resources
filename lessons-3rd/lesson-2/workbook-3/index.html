@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following conversation between the attendant and the customer at a watch shop using {!GRI|この／その／あの|l2-p2}.',
+
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Look at the picture and complete the following conversation between the attendant and the customer at a watch shop using {!GRI|この／その／あの|l2-p2}.</p>'+
+        '<div class="center">{!IMG|3rd-l2-wb3-1.png|1:￥3,000; 2:￥2,800; 3:￥1,500}</div><br>'+
+        
+        '<p><span style="visibility:hidden;">0. </span>Attendant：いらっしゃいませ。</p>'+
+        
+        '<div class="problem">Customer <small>(<em>pointing at watch #1</em>)</small>：{このとけいはいくらですか|この時計はいくらですか|answer;hint:(How much is this watch?);width:200}。</div>'+
+        
+        '<p><span style="visibility:hidden;">0. </span>Attendant：そのとけいはさんぜんえんです。</p>'+
+        
+        '<div class="problem">Customer <small>(<em>pointing at watch #2</em>)</small>：{そのとけいはいくらですか|その時計はいくらですか|answer;hint:(How much is that watch?);width:200}。</div>'+
+        
+        '<div class="problem">Attendant：{%(このとけい/これ)はにせんはっぴゃくえんです|%(この時計/これ)は二千八百円です|' + Japanese.getAlts('この{時計}は{二千八百}{円}です', 'とけい|にせんはっぴゃく|えん') + 'answer}。</div>'+
+        
+        '<div class="problem">Customer <small>(<em>pointing at watch #3</em>)</small>：{あのとけいはいくらですか|あの時計はいくらですか|answer;hint:(How much is that watch?);width:200}。</div>'+
+        
+        '<div class="problem">Attendant：{%(あのとけい/あれ)はせんごひゃくえんです|%(あの時計/あれ)は千五百円です|' + Japanese.getAlts('あの{時計}は{千五百}{円}です', 'とけい|せんごひゃく|えん') + 'answer}。</div>'+
+        
+        '<div class="problem">Customer <small>(<em>decided on #3</em>)</small>：{じゃあ、あのとけいをください|じゃあ、あの時計をください|answer;hint:(Then, I\'ll take that watch.)}。</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

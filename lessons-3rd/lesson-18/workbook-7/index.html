@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～ばよかったです|l18-p6}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the sentences, using {!GRI|～ばよかったです|l18-p6}.</p>'+
+        
+        '<div class="problem">'+
+          'レストランに<ruby>行<rt>い</rt></ruby>きましたが、<ruby>閉<rt>し</rt></ruby>まっていました<br>'+
+          '(I should have called.)<br>'+
+          '{電話すればよかったです|でんわすればよかったです|' + Japanese.getAlts('{電話}すれば{よ}かったです', 'でんわ|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>冷蔵庫<rt>れいぞうこ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いましたが、すぐ<ruby>壊<rt>こわ</rt></ruby>れてしまいました。<br>'+
+          '(I should not have bought a cheap one.)<br>'+
+          '{安いのを買わなければよかったです|やすいのをかわなければよかったです|' + Japanese.getAlts('{安}いのを{買}わなければ{よ}かったです', 'やす|か|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'ほしかった<ruby>服<rt>ふく</rt></ruby>が、もう<ruby>店<rt>みせ</rt></ruby>にありません。<br>'+
+          '(I should have bought those clothes.)<br>'+
+          '{あの服を買えばよかったです|あのふくをかえばよかったです|' + Japanese.getAlts('あの{服}を{買}えば{よ}かったです', 'ふく|か|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>父<rt>ちち</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>時計<rt>とけい</rt></ruby>をなくしてしまったんです。<br>'+
+          '(I should have been more cautious.)<br>'+
+          '{もっと気をつければよかったです|もっときをつければよかったです|' + Japanese.getAlts('もっと{気}を{つ}ければ{よ}かったです', 'き|付|良') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+      
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>You find yourself in the following situations. Translate what you would say, using {!GRI|～ばよかったです|l18-p6}.</p>'+
+        '<div class="problem">'+
+          'お<ruby>金<rt>かね</rt></ruby>がありません。<br>'+
+          '(I should not have gone shopping.)<br>'+
+          '{買い物をしなければよかったです|かいものをしなければよかったです|' + Japanese.getAlts('{買}い{物}をしなければ{よ}かったです', 'か|もの|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>気分<rt>きぶん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いです。<br>'+
+          '(I should not have read a book in the car.)<br>'+
+          '{車の中で本を読まなければよかったです|くるまのなかでほんをよまなければよかったです|' + Japanese.getAlts('{車}の{中}で{本}を{読}まなければ{よ}かったです', 'くるま|なか|ほん|よ|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<ruby>試験<rt>しけん</rt></ruby>の<ruby>成績<rt>せいせき</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったです。<br>'+
+          '(I should have studied more.)<br>'+
+          '{もっと勉強すればよかったです|もっとべんきょうすればよかったです|' + Japanese.getAlts('もっと{勉強}すれば{よ}かったです', 'べんきょう|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'かぜをひいてしまいました。<br>'+
+          '(Last night, I should not have gone out.)<br>'+
+          '{きのうの夜、出かけなければよかったです|きのうのよる、でかけなければよかったです|' + Japanese.getAlts('{昨日}の{夜}、{出}かけなければ{よ}かったです', 'きのう|よる|で|良') + 'answer}。'+
+        '</div>'+
+      '</div><br>'+
+      
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">III</span>Translate the following sentences.</p>'+
+        '<div class="problem">'+
+          'I should not have drank old milk.<br>'+
+          '{古い牛乳を飲まなければよかったです|ふるいぎゅうにゅうをのまなければよかったです|' + Japanese.getAlts('{古}い{牛乳}を{飲}まなければ{よ}かったです', 'ふる|ぎゅうにゅう|の|良') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I should have apologized that time.<br>'+
+          '{あの時謝ればよかったです|あのときあやまればよかったです|' + Japanese.getAlts('あの{時}{謝}れば{よ}かったです', 'とき|あやま|良') + 'answer}。'+
+        '</div>'+
+      '</div>'
+       
+    });</script>
+  </body>
+</html>

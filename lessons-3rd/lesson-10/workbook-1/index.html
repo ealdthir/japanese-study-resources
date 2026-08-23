@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Practice what you learned about {!GRI|comparing two items|l10-p1}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences.</p>'+
+        '<div class="problem">'+
+          'Russia (ロシア) is larger than Canada (カナダ).<br>'+
+          '{ロシアのほうがカナダより大きいです|ロシアのほうがカナダよりおおきいです|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Sundays are more fun than Mondays.<br>'+
+          '{日曜日のほうが月曜日より楽しいです|にちようびのほうがげつようびよりたのしいです|' + Japanese.getAlts('{日曜日}のほうが{月曜日}より{楽}しいです', 'にちようび|げつようび|たの') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Takeshi is older than Mary.<br>'+
+          '{たけしさんのほうがメアリーさんより年上です|たけしさんのほうがメアリーさんよりとしうえです|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Q：Which do you like better, soccer or baseball?<br>'+
+            '{サッカーと野球と%(どっち/どちら)のほうが好きですか|サッカーとやきゅうと%(どっち/どちら)のほうがすきですか|' + Japanese.getAlts('サッカーと{野球}と{どっち}のほうが{好}きですか', 'やきゅう|どちら|す') + 'answer}。<br><br><br>'+
+        
+            'A：I like baseball better.<br>'+
+            '{野球のほうが好きです|やきゅうのほうがすきです|' + Japanese.getAlts('{野球}のほうが{好}きです', 'やきゅう|す') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Make comparative sentences in Japanese by translating the following sentences.</p>'+
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Q：Which is harder (<ruby>大変<rt>たいへん</rt></ruby>), Japanese class or business class?<br>'+
+            '{日本語のクラスとビジネスのクラスと%(どっち/どちら)のほうが大変ですか|にほんごのクラスとビジネスのクラスと%(どっち/どちら)のほうがたいへんですか|' + Japanese.getAlts('{日本語}のクラスとビジネスのクラスと{どっち}のほうが{大変}ですか', 'にほんご|どちら|たいへん') + 'answer}。<br><br><br>'+
+
+            'A：Japanese class is harder than business class.<br>'+
+            '{日本語のクラスのほうがビジネスのクラスより大変です|にほんごのクラスのほうがビジネスのクラスよりたいへんです|' + Japanese.getAlts('{日本語}のクラスのほうがビジネスのクラスより{大変}です', 'にほんご|たいへん') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Q：Which do you like better, summer or winter?<br>'+
+            '{夏と冬と%(どっち/どちら)のほうが好きですか|なつとふゆと%(どっち/どちら)のほうがすきですか|' + Japanese.getAlts('{夏}と{冬}と{どっち}のほうが{好}きですか', 'なつ|ふゆ|どちら|す') + 'answer}。<br><br><br>'+
+
+            'A：I like summer more than winter.<br>'+
+            '{夏のほうが%(冬より/)好きです|なつのほうが%(ふゆより/)すきです|' + Japanese.getAlts('{夏}のほうが{冬}より{好}きです', 'なつ|ふゆ|す') + Japanese.getAlts('{夏}のほうが{好}きです', 'なつ|す') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Q：Which do you think is more difficult, Japanese or Chinese?<br>'+
+            '{日本語と中国語と%(どっち/どちら)のほうが難しいと思いますか|にほんごとちゅうごくごと%(どっち/どちら)のほうがむずかしいとおもいますか|' + Japanese.getAlts('{日本語}と{中国語}と{どっち}のほうが{難}しいと{思}いますか', 'にほんご|ちゅうごくご|どちら|むずか|おも') + 'answer}。<br><br><br>'+
+
+            'A：I think Japanese is more difficult than Chinese.<br>'+
+            '{日本語のほうが%(中国語より/)難しいと思います|にほんごのほうが%(ちゅうごくごより/)むずかしいとおもいます|' + Japanese.getAlts('{日本語}のほうが{中国語}より{難}しいと{思}います', 'にほんご|ちゅうごくご|むずか|おも') + Japanese.getAlts('{日本語}のほうが{難}しいと{思}います', 'にほんご|むずか|おも') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

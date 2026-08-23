@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～といいですね／～といいんですが|l16-p3}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Wish the following people luck, using {!GRI|～といいですね|l16-p3}.</p>'+
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend: あしたは<ruby>私<rt>わたし</rt></ruby>の<ruby>誕生日<rt>たんじょうび</rt></ruby>なんです。<br><br>'+
+            'You: {プレゼントがたくさんもらえるといいですね|プレゼントがたくさんもらえると良いですね|プレゼントがたくさんもらえるとよいですね|answer;hint:(I hope you can receive a lot of presents.)}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend: <ruby>今<rt>いま</rt></ruby>、<ruby>仕事<rt>しごと</rt></ruby>を<ruby>探<rt>さが</rt></ruby>しているんです。<br><br>'+
+            'You: {いい仕事が見つかるといいですね|いいしごとがみつかるといいですね|' + Japanese.getAlts('{い}い{仕事}が{見}つかると{い}いですね', '良|しごと|み|良') + Japanese.getAlts('{よ}い{仕事}が{見}つかると{よ}いですね', '良|しごと|み|良') + 'answer;hint:(I hope you find a good job.)}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend: <ruby>来年<rt>らいねん</rt></ruby><ruby>留学<rt>りゅうがく</rt></ruby>する<ruby>予定<rt>よてい</rt></ruby>です。<br><br>'+
+            'You: {いろいろな経験ができるといいですね|いろいろなけいけんができるといいですね|' + Japanese.getAlts('{いろいろ}な{経験}ができると{い}いですね', '色々|けいけん|良') + Japanese.getAlts('{いろいろ}な{経験}ができると{よ}いですね', '色々|けいけん|良') + 'answer;hint:(I hope you can have various experiences.);width:300}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          '<div class="inner-problem">'+
+            'Your friend: <ruby>私<rt>わたし</rt></ruby>の<ruby>猫<rt>ねこ</rt></ruby>が<ruby>病気<rt>びょうき</rt></ruby>なんです。<br><br>'+
+            'You: {早くよくなるといいですね|はやくよくなるといいですね|' + Japanese.getAlts('{早}く{よ}くなると{い}いですね', 'はや|良|良') + Japanese.getAlts('{早}く{よ}くなると{よ}いですね', 'はや|良|良') + 'answer;width:264;hint:(I hope [your cat] gets better soon.)}。'+
+          '</div>'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Translate the sentences, using {!GRI|～といいんですが|l16-p3}.</p>'+
+        '<div class="problem">'+
+          'I want to go to a graduate school. I hope I can receive a scholarship.<br>'+
+          '{大学院に行きたいです。奨学金がもらえるといいんですが。|だいがくいんにいきたいです。しょうがくきんがもらえるといいんですが。|' + Japanese.getAlts('{大学院}に{行}きたいです。{奨学金}がもらえると{い}いんですが。', 'だいがくいん|い|しょうがくきん|良') + Japanese.getAlts('{大学院}に{行}きたいです。{奨学金}がもらえると{よ}いんですが。', 'だいがくいん|い|しょうがくきん|良') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'There is an exam tomorrow morning. I hope I do not oversleep.<br>'+
+          '{あしたの朝、試験があります。朝寝坊しないといいんですが。|あしたのあさ、しけんがあります。あさねぼうしないといいんですが。|' + Japanese.getAlts('{明日}の{朝}、{試験}があります。{朝寝坊}しないと{い}いんですが。', 'あした|あさ|しけん|あさねぼう|良') + Japanese.getAlts('{明日}の{朝}、{試験}があります。{朝寝坊}しないと{よ}いんですが。', 'あした|あさ|しけん|あさねぼう|良') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I have to give a presentation tomorrow. I hope I will not be too nervous.<br>'+
+          '{あした、発表しなければいけません。緊張しすぎないといいんですが。|あした、はっぴょうしなければいけません。きんちょうしすぎないといいんですが。|' + Japanese.getAlts('{あした}、{発表}しなければいけません。{緊張}しすぎないと{い}いんですが。', '明日|はっぴょう|きんちょう|良') + Japanese.getAlts('{あした}、{発表}しなければいけません。{緊張}しすぎないと{よ}いんですが。', '明日|はっぴょう|きんちょう|良') + 'answer}'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'We are planning on having a barbecue. I hope it does not rain.<br>'+
+          '{バーベキューをするつもりです。雨が降らないといいんですが。|バーベキューをするつもりです。あめがふらないといいんですが。|' + Japanese.getAlts('バーベキューをするつもりです。{雨}が{降}らないと{い}いんですが。', 'あめ|ふ|良') + Japanese.getAlts('バーベキューをするつもりです。{雨}が{降}らないと{よ}いんですが。', 'あめ|ふ|良') + 'answer}'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|Nounも|l2-p5} and {!GRI|Nounじゃないです|l2-p6}.',
+
+      quizlet : 
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Translate the following sentences into Japanese. Use {!GRI|も|l2-p5} after the underlined phrases.</p>'+
+      '<div class="count-problems">'+
+        '<div class="problem inline-columns">'+
+          '<div>'+
+            'Ms. Tanaka is Japanese.<br>'+
+            '{たなかさんはにほんじんです|たなかさんは日本人です|answer}。'+
+          '</div>'+
+          
+          '<div>'+
+            '<span class="ul">Mr. Yoshida</span> is Japanese, too.<br>'+
+            '{よしださんもにほんじんです|よしださんも日本人です|answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem inline-columns">'+
+          '<div>'+
+            'Ms. Tanaka is 20 years old.<br>'+
+            '{たなかさんははたちです|たなかさんは二十歳です|' + Japanese.getAlts('たなかさんはにじ{ゅ}っさいです', '') + 'answer}。'+
+          '</div>'+
+          
+          '<div>'+
+            '<span class="ul">Mr. Yoshida</span> is 20 years old, too.<br>'+
+            '{よしださんもはたちです|よしださんも二十歳です|' + Japanese.getAlts('よしださんもにじ{ゅ}っさいです', '') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem inline-columns">'+
+          '<div>'+
+            'This umbrella is 2,000 yen.<br>'+
+            '{このかさはにせんえんです|この傘は二千円です|' + Japanese.getAlts('この{傘}は{二千円}です', 'かさ|にせんえん') + 'answer}。'+
+          '</div>'+
+          
+          '<div>'+
+            '<span class="ul">That umbrella</span> is 2,000 yen, too.<br>'+
+            '{%(その/あの)かさもにせんえんです|%(その/あの)傘も二千円です。|' + Japanese.getAlts('{その}{傘}も{二千円}です。', 'あの|かさ|にせんえん') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem inline-columns">'+
+          '<div>'+
+            'This is my bicycle.<br>'+
+            '{これはわたしのじてんしゃです|これは私の自転車です|' + Japanese.getAlts('これは{私}の{自転車}です', 'わたし|じてんしゃ') + 'answer}。'+
+          '</div>'+
+          
+          '<div>'+
+            '<span class="ul">That</span> is my bicycle, too.<br>'+
+            '{%(それ/あれ)もわたしのじてんしゃです|%(それ/あれ)も私の自転車です|' + Japanese.getAlts('{それ}も{私}の{自転車}です', 'あれ|わたし|じてんしゃ') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem inline-columns">'+
+          '<div>'+
+            'Takeshi\'s major is history.<br>'+
+            '{たけしさんのせんこうはれきしです|たけしさんの専攻は歴史です|' + Japanese.getAlts('たけしさんの{専攻}は{歴史}です', 'せんこう|れきし') + 'answer}。'+
+          '</div>'+
+          
+          '<div>'+
+            '<span class="ul">My major</span> is history, too.<br>'+
+            '{わたしのせんこうもれきしです|私の専攻も歴史です|' + Japanese.getAlts('{私}の{専攻}も{歴史}です', 'わたし|せんこう|れきし') + 'answer}。'+
+          '</div>'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Answer the following questions in the {!GRI|negative|l2-p6}.</p>'+
+      '<div class="count-problems">'+
+        '<div class="problem">'+
+          'たけしさんはかいしゃいんですか。<br>'+
+          'いいえ、{%(たけしさんは/)かいしゃいんじゃないです|%(たけしさんは/)会社員じゃないです|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'たけしさんはアメリカじんですか。<br>'+
+          '{いいえ、%(たけしさんは/)アメリカじんじゃないです|いいえ、%(たけしさんは/)アメリカ人じゃないです|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'たけしさんのせんこうはけいざいですか。<br>'+
+          '{いいえ、%(たけしさんのせんこうは/)けいざいじゃないです|いいえ、%(たけしさんの専攻は/)経済じゃないです|' + Japanese.getAlts('いいえ、たけしさんの{専攻}は{経済}じゃないです', 'せんこう|けいざい') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'これはたけしさんのかさですか。(ゆいのかさ)<br>'+
+          '{いいえ、たけしさんのかさじゃないです|いいえ、たけしさんの傘じゃないです|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'これはたけしさんのほんですか。(けんのほん)<br>'+
+          '{いいえ、たけしさんのほんじゃないです|いいえ、たけしさんの本じゃないです|answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

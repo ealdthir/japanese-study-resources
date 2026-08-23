@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Create sentences for the {!GRI|things you like and the things you dislike|l5-p4}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Create sentences for the things you like and the things you dislike. Use {!GRI|<ruby>好<rt>す</rt></ruby>き(な)|l5-p4} for "like" and {!GRI|<ruby>嫌<rt>きら</rt></ruby>い(な)|l5-p4} for "don\'t like." Use <ruby>大<rt>だい</rt></ruby>～ for emphasis, to say you strongly like/dislike or more simply "love/hate" something.</p>'+
+        
+        '<p class="section-desc">Things you like</p>'+
+        '<div class="example-problem">'+
+          '<div class="inner-problem valign-top">'+
+            'Genki<br>'+
+            '<ruby>私<rt>わたし</rt></ruby>は{げんき|Genki}が{好き|すき|answer}です。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Japanese class<br>'+
+          '{私は日本語のクラスが好きです|わたしはにほんごのクラスがすきです|' + Japanese.getAlts('{私}は{日本語}のクラスが{好}きです', 'わたし|にほんご|す') + 'answer}。'+
+        '</div>'+
+        
+        '<p class="section-desc">Things you really like</p>'+
+        '<div class="problem">'+
+          'cats<br>'+
+          '{私は猫が大好きです|わたしはねこがだいすきです|' + Japanese.getAlts('{私}は{猫}が{大}{好}きです', 'わたし|ねこ|だい|す') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'ocean<br>'+
+          '{私は海が大好きです|わたしはうみがだいすきです|' + Japanese.getAlts('{私}は{海}が{大}{好}きです', 'わたし|うみ|だい|す') + 'answer}。'+
+        '</div>'+
+        
+        '<p class="section-desc">Things you dislike</p>'+
+        '<div class="problem">'+
+          'Mondays<br>'+
+          '{私は月曜日が嫌いです|わたしはげつようびがきらいです|' + Japanese.getAlts('{私}は{月曜日}が{嫌}いです', 'わたし|げつようび|きら') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'cold mornings<br>'+
+          '{私は寒い朝が嫌いです|わたしはさむいあさがきらいです|' + Japanese.getAlts('{私}は{寒}い{朝}が{嫌}いです', 'わたし|さむ|あさ|きら') + 'answer}。'+
+        '</div>'+
+        
+        '<p class="section-desc">Things you really dislike</p>'+
+        '<div class="problem">'+
+          'homework<br>'+
+          '{私は宿題が大嫌いです|わたしはしゅくだいがだいきらいです|' + Japanese.getAlts('{私}は{宿題}が{大}{嫌}いです', 'わたし|しゅくだい|だい|きら') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'frightening movies<br>'+
+          '{私は怖い映画が大嫌いです|わたしはこわいえいががだいきらいです|' + Japanese.getAlts('{私}は{怖}い{映画}が{大}{嫌}いです', 'わたし|こわ|えいが|だい|きら') + 'answer}。'+
+        '</div>'+
+        
+        '<p class="section-desc">Things you neither like nor dislike</p>'+
+        '<div class="problem">'+
+          'this town<br>'+
+          '{私はこの町が好きでも嫌いでもないです|わたしはこのまちがすきでもきらいでもないです|' + Japanese.getAlts('{私}はこの{町}が{好}きでも{嫌}いでもないです', 'わたし|まち|す|きら') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'fish<br>'+
+          '{私は魚が好きでも嫌いでもないです|わたしはさかながすきでもきらいでもないです|' + Japanese.getAlts('{私}は{魚}が{好}きでも{嫌}いでもないです', 'わたし|さかな|す|きら') + 'answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

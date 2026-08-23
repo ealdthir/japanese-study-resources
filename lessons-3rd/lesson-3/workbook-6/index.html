@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Translate the following sentences into Japanese. {!GRI|Click here|l3-p6} to review Frequency Adverbs.',
+
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Translate the following sentences into Japanese.</p>'+
+        
+        '<div class="problem valign-top">'+
+          'I often go to the library.<br>'+
+          '<ruby>私<rt>わたし</rt></ruby>は{よく|良く|answer}<ruby>図書館<rt>としょかん</rt></ruby>{に}{行きます|いきます|answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Yumi often comes to my house.<br>'+
+          '{ゆみさんはよく私の家に来ます|ゆみさんはよくわたしの%(いえ/うち)にきます|' + Japanese.getAlts('ゆみさんは{よ}く{私}の{家}に{来}ます', '良|わたし|いえ|き') + Japanese.getAlts('ゆみさんは{よ}く{私}の{家}に{来}ます', '良|わたし|うち|き') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I usually get up at six.<br>'+
+          '{私はたいてい六時に起きます|わたしはたいていろくじにおきます|' + Japanese.getAlts('{私}はたいてい{六時}に{起}きます', 'わたし|ろくじ|お') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Professor Yamashita usually goes to bed at eleven.<br>'+
+          '{山下先生はたいてい十一時に寝ます|やましたせんせいはたいていじゅういちじにねます|' + Japanese.getAlts('{山下}{先生}はたいてい{十一時}に{寝}ます', 'やました|せんせい|じゅういちじ|ね') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'I sometimes read Japanese newspapers.<br>'+
+          '{私は時々日本の新聞を読みます|わたしはときどきにほんのしんぶんをよみます|' + Japanese.getAlts('{私}は{時々}{日本}の{新聞}を{読}みます', 'わたし|ときどき|にほん|しんぶん|よ') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Takeshi sometimes drinks coffee at that cafe. (away from speaker & listener)<br>'+
+          '{たけしさんは時々あのカフェでコーヒーを飲みます|たけしさんはときどきあのカフェでコーヒーをのみます|' + Japanese.getAlts('たけしさんは{時々}あのカフェでコーヒーを{飲}みます', 'ときどき|の') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'Yui does not eat much.<br>'+
+          '{ゆいさんはあまり食べません|ゆいさんはあまりたべません|answer}。'+
+        '</div>'+
+      '</div>'
+      
+    });</script>
+  </body>
+</html>

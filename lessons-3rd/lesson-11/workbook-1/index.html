@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～たい|l11-p1}.',
+      
+      quizlet : 
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">I</span>Make sentences about two things you want to do and two things you don\'t want to do, using the cues below.</p>'+
+        '<div class="columns-2 clear">'+
+          '<div>'+
+            '<div class="problem">'+
+              'What you want to do:<br>'+
+              '<div class="inline-problem">'+
+                '(a) {ピアノを習いたいです|ピアノをならいたいです|answer;hint:ピアノを<ruby>習<rt>なら</rt></ruby>う}。<br><br><br>'+
+                '(b) {外国に住みたいです|がいこくにすみたいです|' + Japanese.getAlts('{外国}に{住}みたいです', 'がいこく|す') + 'answer;hint:<ruby>外国<rt>がいこく</rt></ruby>に<ruby>住<rt>す</rt></ruby>む}。'+
+              '</div>'+
+            '</div>'+
+          '</div>'+
+
+          '<div>'+
+            '<div class="problem">'+
+              'What you don\'t want to do:<br>'+
+              '<div class="inline-problem">'+
+                '(a) {学校をやめたくないです|がっこうをやめたくないです|answer;hint:<ruby>学校<rt>がっこう</rt></ruby>をやめる}。<br><br><br>'+
+                '(b) {友だちとけんかしたくないです|ともだちとけんかしたくないです|' + Japanese.getAlts('{友}{達}とけんかしたくないです', 'とも|だち') + 'answer;hint:<ruby>友<rt>とも</rt></ruby>だちとけんかする}。'+
+              '</div>'+
+            '</div>'+
+          '</div>'+
+        '</div>'+
+      '</div><br>'+
+        
+      '<div class="count-problems">'+
+        '<p class="sectionDesc3rd"><span class="sectionNumber3rd">II</span>Write whether you wanted or did not want to do the following things when you were a child.</p>'+
+        '<div class="example-problem">'+
+          '<div class="inner-problem">'+
+            'go to school<br>'+
+            '<i class="fa">&#xf061;</i>　<ruby>子供<rt>こども</rt></ruby>の<ruby>時<rt>とき</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたかったです。／<ruby>子供<rt>こども</rt></ruby>の<ruby>時<rt>とき</rt></ruby>、<ruby>学校<rt>がっこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたくなかったです。'+
+          '</div>'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'own a dog<br>'+
+          '<i class="fa">&#xf061;</i>　{子供の時、犬を飼い%(たかった/たくなかった)です|こどものとき、いぬをかい%(たかった/たくなかった)です|' + Japanese.getAlts('{子}{供}の{時}、{犬}を{飼}い{たかった}です', 'こ|ども|とき|いぬ|か|たくなかった') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'eat snacks<br>'+
+          '<i class="fa">&#xf061;</i>　{子供の時、お菓子を食べ%(たかった/たくなかった)です|こどものとき、おかしをたべ%(たかった/たくなかった)です|' + Japanese.getAlts('{子}{供}の{時}、お{菓子}を{食}べ{たかった}です', 'こ|ども|とき|かし|た|たくなかった') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'ride an airplane<br>'+
+          '<i class="fa">&#xf061;</i>　{子供の時、飛行機に乗り%(たかった/たくなかった)です|こどものとき、ひこうきにのり%(たかった/たくなかった)です|' + Japanese.getAlts('{子}{供}の{時}、{飛行機}に{乗}り{たかった}です', 'こ|ども|とき|ひこうき|の|たくなかった') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'be a singer<br>'+
+          '<i class="fa">&#xf061;</i>　{子供の時、歌手になり%(たかった/たくなかった)です|こどものとき、かしゅになり%(たかった/たくなかった)です|' + Japanese.getAlts('{子}{供}の{時}、{歌手}になり{たかった}です', 'こ|ども|とき|かしゅ|たくなかった') + 'answer}。'+
+        '</div>'+
+        
+        '<div class="problem">'+
+          'play games<br>'+
+          '<i class="fa">&#xf061;</i>　{子供の時、ゲームをし%(たかった/たくなかった)です|こどものとき、ゲームをし%(たかった/たくなかった)です|' + Japanese.getAlts('{子}{供}の{時}、ゲームをし{たかった}です', 'こ|ども|とき|たくなかった') + 'answer}。'+
+        '</div>'+
+      '</div>'
+        
+    });</script>
+  </body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      type : 'fill',
+      info : 'Complete the following problems using {!GRI|～てもいいですか|l6-p4}.',
+
+      quizlet : 
+        '<div class="count-problems">'+
+          '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Ask the following people if it is okay to do the following things, using {!GRI|～てもいいですか|l6-p4}.</p>'+
+          
+          '<p class="section-desc">To your friend at their apartment:</p>'+
+          '<div class="problem">'+
+            'enter the room<br>'+
+            '{部屋に入ってもいいですか|へやにはいってもいいですか|' + Japanese.getAlts('{部屋}に{入}っても{い}いですか', 'へや|はい|良') + Japanese.getAlts('{部屋}に{入}っても{よ}いですか', 'へや|はい|良') + 'answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'look at the pictures<br>'+
+            '{写真を見てもいいですか|しゃしんをみてもいいですか|' + Japanese.getAlts('{写真}を{見}ても{い}いですか', 'しゃしん|み|良') + Japanese.getAlts('{写真}を{見}ても{よ}いですか', 'しゃしん|み|良') + 'answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'turn on the TV<br>'+
+            '{テレビをつけてもいいですか|テレビをつけても良いですか|テレビをつけてもよいですか|answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'open the window<br>'+
+            '{窓を開けてもいいですか|まどをあけてもいいですか|' + Japanese.getAlts('{窓}を{開}けても{い}いですか', 'まど|あ|良') + Japanese.getAlts('{窓}を{開}けても{よ}いですか', 'まど|あ|良') + 'answer}。'+
+          '</div><br>'+
+        
+          '<p class="section-desc">To your teacher in class:</p>'+
+          '<div class="problem">'+
+            'go to the restroom<br>'+
+            '{トイレに行ってもいいですか|トイレにいってもいいですか|' + Japanese.getAlts('トイレに{行}っても{よ}いですか', 'い|良') + 'answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'speak english<br>'+
+            '{英語を話してもいいですか|えいごをはなしてもいいですか|' + Japanese.getAlts('{英語}を{話}しても{い}いですか', 'えいご|はな|良') + Japanese.getAlts('{英語}を{話}しても{よ}いですか', 'えいご|はな|良') + 'answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'borrow a textbook<br>'+
+            '{教科書を借りてもいいですか|きょうかしょをかりてもいいですか|' + Japanese.getAlts('{教科書}を{借}りても{い}いですか', 'きょうかしょ|か|良') + Japanese.getAlts('{教科書}を{借}りても{よ}いですか', 'きょうかしょ|か|良') + 'answer}。'+
+          '</div>'+
+        
+          '<div class="problem">'+
+            'be absent from class tomorrow<br>'+
+            '{あしたクラスを休んでもいいですか|あしたクラスをやすんでもいいですか|' + Japanese.getAlts('{明日}クラスを{休}んでも{い}いですか', 'あした|やす|良') + Japanese.getAlts('{明日}クラスを{休}んでも{よ}いですか', 'あした|やす|良') + 'answer}。'+
+          '</div>'+
+        '</div>'
+    });</script>
+  </body>
+</html>

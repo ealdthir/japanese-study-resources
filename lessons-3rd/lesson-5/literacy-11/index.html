@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" prefix="og: http://ogp.me/ns#" class="lang-en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition</title>
+    <meta name="title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta property="og:title" content="Hiragana - Lesson 0 | Japanese Study Resources - 3rd Edition">
+    <meta name="description" content="Drag the Kana to the matching Romaji.">
+    <meta property="og:description" content="Drag the Kana to the matching Romaji.">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="shortcut icon" type="image/x-icon" href="../../../resources/images/japaneseco.ico">
+
+    <meta name="keywords" content="Japanese I, page 20, page 21, japanese, quizzes, exercises, 3rd Edition" lang="en">
+    <meta name="language" content="en">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:site_name" content="ealdthir.github.io">
+    <meta property="og:url" content="https://ealdthir.github.io/japanese-study-resources/lessons-3rd/lesson-0/hiragana-1/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://ealdthir.github.io/japanese-study-resources/resources/images/japanese-thumb.png">
+
+    <link rel="stylesheet" href="../../../resources/css/stylesheet.min.css">
+    <script src="../../../resources/javascript/head.min.js"></script>
+  </head>
+
+  <body>
+    
+    <header>
+      <h1><a href="../../" id="home-link" class="edition-icon third-ed">Japanese Study Resources</a></h1>
+      <a id="fork-me" href="https://github.com/ealdthir/japanese-study-resources">Fork Me</a>
+    </header>
+    
+    <div id="content">
+      <div id="exercise" class="content-block">
+        <div id="quiz-result"></div>
+        <div id="quiz-zone" class="clear"></div>
+        <div id="quiz-timer" class="center"></div>
+      </div>
+    </div>
+    
+    <footer class="clear">
+      <ul class="footer-left">
+        <li><a href="../../" id="footer-home">Home</a></li>
+        <li><a href="../../../privacy/">Privacy</a></li>
+        <li><a href="../../../help/">Help</a></li>
+      </ul>
+    </footer>
+        
+    <script src="../../../resources/javascript/dragula.min.js"></script>
+    <script src="../../../resources/javascript/easytimer.min.js"></script>
+    <script src="../../../resources/javascript/exercises/3rd-ed.min.js"></script>
+    <script src="../../../resources/javascript/japanese.min.js"></script>
+    <script src="../../../resources/javascript/all.min.js"></script>
+    <script>Japanese.generateQuiz({
+      format : 'practice',
+      type : ['multi', 'fill', 'drag'],
+      info : ['Read the katakana and choose the answer that matches it.', 'Read the katakana and the English words, then write the letter for each match.', 'Match the following katakana words with the English equivalents.'],
+      
+      quizlet : [
+        // MULTIPLE CHOICE
+        [
+          {
+            question : 'コーヒー',
+            answers : [
+              'Acoffee',
+              'cafe',
+              'concert',
+              'cake'
+            ]
+          },
+          
+          {
+            question : 'コンサート',
+            answers : [
+              'Aconcert',
+              'coffee',
+              'classical music',
+              'cake'
+            ]
+          },
+          
+          {
+            question : 'ウィーン',
+            answers : [
+              'AVienna',
+              'cake',
+              'cafe',
+              'concert'
+            ]
+          },
+          
+          {
+            question : 'カフェ',
+            answers : [
+              'Acafe',
+              'cake',
+              'coffee',
+              'classical music'
+            ]
+          },
+          
+          {
+            question : 'クラシック',
+            answers : [
+              'Aclassical music',
+              'concert',
+              'Vienna',
+              'coffee'
+            ]
+          },
+          
+          {
+            question : 'ケーキ',
+            answers : [
+              'Acake',
+              'cafe',
+              'coffee',
+              'concert'
+            ]
+          }
+        ],
+        
+        
+        // WRITTEN
+        '<div class="count-problems">'+
+          '<p class="sectionDesc3rd"><span class="sectionNumber3rd fa">&#xf054;</span>Read the katakana and the English words, then write the letter for each match.</p>'+
+        
+          '<div class="columns-2 clear">'+
+            '<div>'+
+              '<div class="problem">({b})　コーヒー</div>'+
+              '<div class="problem">({e})　コンサート</div>'+
+              '<div class="problem">({f})　ウィーン</div>'+
+            '</div>'+
+            
+            '<div>'+
+              '<div class="problem">({c})　カフェ</div>'+
+              '<div class="problem">({d})　クラシック</div>'+
+              '<div class="problem">({a})　ケーキ</div>'+
+            '</div>'+
+          '</div>'+
+        
+          '<div class="sub-section inline-problem set-problem-width-med">'+
+            '<div class="block">(a) cake</div>'+
+            '<div class="block">(b) coffee</div>'+
+            '<div class="block">(c) cafe</div>'+
+            '<div class="block">(d) classical music</div>'+
+            '<div class="block">(e) concert</div>'+
+            '<div class="block">(f) Vienna</div>'+
+          '</div>'+
+        '</div>',
+        
+        
+        // DRAG AND DROP
+        {
+          'コーヒー' : 'coffee',
+          'コンサート' : 'concert',
+          'ウィーン' : 'Vienna',
+          'カフェ' : 'cafe',
+          'クラシック' : 'classical music',
+          'ケーキ' : 'cake'
+        }
+      ]
+    });</script>
+  </body>
+</html>

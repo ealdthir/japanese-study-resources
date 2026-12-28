@@ -83,6 +83,7 @@ If you have any suggestions, feedback, questions, or bugs to report, feel free t
 - [KanjiTomo](https://www.kanjitomo.net/) (useful for reading manga, LNs, etc.)
 - [Japanese xlsx Vocab Lists](https://github.com/ealdthir/japanese-study-resources/tree/master/resources/tools/wordlist_E-J) (these are based on the vocab in Japanese/on the site -- useful for printing out/using as a quick reference)
 - [Useful Tools List](https://ealdthir.github.io/japanese-study-resources/help/japanese-guide/#tools) (more in-depth list of tools for Japanese study)
+- [JLPT Read](https://jlptread.com/jlpt-reading) (ad-free Japanese graded reading across JLPT N5–N1 with toggleable furigana, audio, 25 illustrated vocabulary topics, plus free no-login furigana converter, kanji stroke-order, and printable PDF worksheet tools)
 
 
 ### Special Thanks
